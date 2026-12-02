@@ -51,6 +51,7 @@ Es gibt keinen Punktestand, das Ergebnis zeigt nur, wer die Runde gewonnen hat.
 | `PORT`      | –       | Standard 3000, setzt Render automatisch |
 | `MAX_ROOMS` | –       | maximale Anzahl gleichzeitiger Räume (Standard 20) |
 | `DATA_DIR`  | –       | Ordner für eigene Kategorien (Standard `./data`) |
+| `HUB_URL`   | –       | Adresse der Spiele-Übersicht (Radlers-Spiele). Ist sie gesetzt, erscheint oben ein 🏠-Knopf |
 
 ## Lokal starten
 
