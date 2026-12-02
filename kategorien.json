@@ -1,0 +1,52 @@
+[
+  {
+    "id": "orte",
+    "name": "Orte",
+    "begriffe": ["Hallenbad", "Flughafen", "Krankenhaus", "Schule", "Supermarkt", "Kino", "Bahnhof", "Zahnarztpraxis", "Kreuzfahrtschiff", "Zoo", "Bäckerei", "Bibliothek", "Fußballstadion", "Campingplatz", "Freizeitpark", "Polizeistation", "Kirche", "Friseursalon", "Tankstelle", "Bauernhof", "Museum", "Hotel", "Fitnessstudio", "Skihütte", "Bierzelt", "Strand", "U-Bahn", "Baumarkt", "Hochzeitsfeier", "Weihnachtsmarkt", "Autowerkstatt", "Gefängnis", "Raumstation", "Zirkus", "Waschanlage", "Sauna"]
+  },
+  {
+    "id": "essen",
+    "name": "Essen",
+    "begriffe": ["Pizza", "Schnitzel", "Spaghetti Bolognese", "Döner", "Currywurst", "Leberkäse", "Brezel", "Sushi", "Burger", "Pfannkuchen", "Käsespätzle", "Kaiserschmarrn", "Gulasch", "Weißwurst", "Lasagne", "Pommes", "Kartoffelsalat", "Rouladen", "Apfelstrudel", "Fondue", "Raclette", "Tacos", "Rührei", "Müsli", "Erdbeerkuchen", "Schwarzwälder Kirschtorte", "Knödel", "Flammkuchen", "Hähnchen", "Bratwurst", "Fischstäbchen", "Tomatensuppe", "Obatzda", "Popcorn", "Nudelsalat"]
+  },
+  {
+    "id": "getraenke",
+    "name": "Getränke",
+    "begriffe": ["Radler", "Weißbier", "Pils", "Spezi", "Apfelschorle", "Glühwein", "Kaffee", "Espresso", "Cappuccino", "Tee", "Kakao", "Orangensaft", "Mineralwasser", "Cola", "Sekt", "Rotwein", "Weißweinschorle", "Aperol Spritz", "Hugo", "Gin Tonic", "Mojito", "Eistee", "Energydrink", "Milch", "Smoothie", "Jägermeister", "Obstler", "Bowle", "Limonade", "Malzbier", "Prosecco", "Whisky", "Cocktail", "Buttermilch"]
+  },
+  {
+    "id": "tiere",
+    "name": "Tiere",
+    "begriffe": ["Hund", "Katze", "Pferd", "Kuh", "Schwein", "Elefant", "Giraffe", "Löwe", "Tiger", "Pinguin", "Delfin", "Hai", "Krokodil", "Känguru", "Eichhörnchen", "Igel", "Fuchs", "Wolf", "Bär", "Adler", "Eule", "Papagei", "Huhn", "Ente", "Schildkröte", "Schlange", "Frosch", "Biene", "Spinne", "Schmetterling", "Maulwurf", "Affe", "Zebra", "Nilpferd", "Faultier", "Hamster"]
+  },
+  {
+    "id": "berufe",
+    "name": "Berufe",
+    "begriffe": ["Arzt", "Lehrerin", "Polizist", "Feuerwehrmann", "Bäcker", "Metzger", "Koch", "Friseurin", "Pilot", "Stewardess", "Bauer", "Tierärztin", "Zahnarzt", "Elektriker", "Klempner", "Schreiner", "Maurer", "Krankenpfleger", "Busfahrer", "Postbote", "Richterin", "Anwalt", "Programmierer", "Journalistin", "Fotograf", "Kellner", "Barkeeper", "Astronaut", "Gärtner", "Mechaniker", "Bankberater", "Schauspielerin", "Hausmeister", "Bademeister", "Förster", "Zauberer"]
+  },
+  {
+    "id": "sport",
+    "name": "Sport & Hobbys",
+    "begriffe": ["Fußball", "Tennis", "Skifahren", "Schwimmen", "Radfahren", "Joggen", "Basketball", "Handball", "Volleyball", "Golf", "Boxen", "Klettern", "Wandern", "Yoga", "Reiten", "Angeln", "Tischtennis", "Bowling", "Darts", "Billard", "Eishockey", "Surfen", "Tauchen", "Schach", "Kegeln", "Snowboarden", "Segeln", "Tanzen", "Formel 1", "Skateboarden", "Gärtnern", "Stricken", "Fotografieren", "Kartenspielen"]
+  },
+  {
+    "id": "filme",
+    "name": "Filme & Serien",
+    "begriffe": ["Titanic", "Harry Potter", "Der Herr der Ringe", "Star Wars", "Der König der Löwen", "Findet Nemo", "Shrek", "Die Eiskönigin", "Jurassic Park", "James Bond", "Fluch der Karibik", "Avatar", "Der Schuh des Manitu", "Tatort", "Game of Thrones", "Friends", "Die Simpsons", "Breaking Bad", "Stranger Things", "Sissi", "Pippi Langstrumpf", "Das Boot", "Zurück in die Zukunft", "Ghostbusters", "Toy Story", "Kevin – Allein zu Haus", "Der Pate", "Matrix", "Rocky", "Top Gun", "Biene Maja", "Wer wird Millionär?", "Sendung mit der Maus"]
+  },
+  {
+    "id": "haushalt",
+    "name": "Im Haushalt",
+    "begriffe": ["Staubsauger", "Kühlschrank", "Waschmaschine", "Bügeleisen", "Toaster", "Wasserkocher", "Mikrowelle", "Spülmaschine", "Kaffeemaschine", "Föhn", "Zahnbürste", "Besen", "Bettdecke", "Kopfkissen", "Sofa", "Fernbedienung", "Lampe", "Teppich", "Vorhang", "Spiegel", "Schere", "Kerze", "Wecker", "Bratpfanne", "Schneebesen", "Korkenzieher", "Flaschenöffner", "Wäscheklammer", "Mülleimer", "Gießkanne", "Bügelbrett", "Duschvorhang", "Klopapier", "Schlüsselbund"]
+  },
+  {
+    "id": "urlaub",
+    "name": "Urlaub & Reisen",
+    "begriffe": ["Koffer", "Reisepass", "Sonnencreme", "Badehose", "Liegestuhl", "Sonnenschirm", "Strandkorb", "Zelt", "Wohnmobil", "Flugzeug", "Kreuzfahrt", "Hotelbuffet", "Postkarte", "Souvenir", "Reiseführer", "Stadtrundfahrt", "Skilift", "Gondel", "Luftmatratze", "Sandburg", "Muschel", "Leuchtturm", "Mallorca", "Venedig", "Paris", "New York", "Gardasee", "Ostsee", "Alpen", "Safari", "Roadtrip", "Rucksack", "Jetlag"]
+  },
+  {
+    "id": "feste",
+    "name": "Feste & Feiern",
+    "begriffe": ["Geburtstag", "Hochzeit", "Weihnachten", "Silvester", "Ostern", "Fasching", "Oktoberfest", "Junggesellenabschied", "Taufe", "Kommunion", "Abiball", "Halloween", "Grillfest", "Sommerfest", "Betriebsfeier", "Einweihungsparty", "Maibaum", "Polterabend", "Schützenfest", "Kirchweih", "Muttertag", "Valentinstag", "Nikolaus", "Adventskranz", "Feuerwerk", "Luftballon", "Geburtstagstorte", "Konfetti", "Geschenk", "Partyhut", "Karaoke", "Tanzfläche", "Lagerfeuer"]
+  }
+]
